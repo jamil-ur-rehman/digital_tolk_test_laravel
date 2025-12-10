@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.backup
+.phpunit.result.cache
+node_modules
+vendor
+storage
+bootstrap/cache
+*.md
+tests
+
